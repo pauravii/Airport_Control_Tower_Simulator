@@ -85,8 +85,37 @@ Switch tabs by clicking them or with the keys 1 to 9.
 - **Emergencies:** choose a flight and a category, then DECLARE. Close the airport's runways for a while and watch holding aircraft run low on fuel.
 - **Timeline:** blocks are predicted runway slots; amber marks a predicted delay, red a conflict.
 
-## 10. Screenshots and demo video
-Add screenshots of each tab to `docs/screenshots/` and link them here, and add the demo video link.
+
+## 10. Application Screenshots
+
+The following screenshots demonstrate the major modules and interface of the Airport Control Tower Simulator.
+
+### 1. Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Airport Radar
+![Radar](screenshots/radar.png)
+
+### 3. Flight Management
+![Flights](screenshots/flights.png)
+
+### 4. Flight Queues
+![Queues](screenshots/queues.png)
+
+### 5. Flight Schedules
+![Schedules](screenshots/schedules.png)
+
+### 6. Flight Routes
+![Routes](screenshots/routes.png)
+
+### 7. Runway Management
+![Runways](screenshots/runways.png)
+
+### 8. Emergency Management
+![Emergencies](screenshots/emergencies.png)
+
+### 9. Analytics
+![Analytics](screenshots/analytics.png)
 
 ## 11. Team contributions
 See `AGENTS.md` section 4 and `docs/ARCHITECTURE.md` section 3.
