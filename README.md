@@ -2,7 +2,7 @@
 
 A web application that simulates an airport control tower. Flights arrive and depart, a priority scheduler decides who gets which runway, emergencies jump the queue, and everything is shown live in the browser: radar, runway rules, analytics charts and a runway timeline.
 
-Built for the **Advanced Data Structures Lab (MCAL11), Practical 12**. Every decision is made by data structures written from scratch (no JDK `PriorityQueue`, `HashMap`, `Stack` or `LinkedList` in the core). Spring Boot only carries JSON between the browser and that code.
+Every decision is made by data structures written from scratch (no JDK `PriorityQueue`, `HashMap`, `Stack` or `LinkedList` in the core). Spring Boot only carries JSON between the browser and that code.
 
 The interface is a dark control room with glass panels and neon accents (see `docs/UI_DESIGN.md`).
 
@@ -117,16 +117,6 @@ The following screenshots demonstrate the major modules and interface of the Air
 ### 9. Analytics
 ![Analytics](screenshots/analytics.png)
 
-## 11. Team contributions
-See `AGENTS.md` section 4 and `docs/ARCHITECTURE.md` section 3.
-
-| Member | Module |
-|---|---|
-| Student 1 (Parth, leader) | Integration, statistics, analytics, testing, documents |
-| Student 2 | Flights, hashing, sorting |
-| Student 3 | Queues, lists, stack and undo, event log |
-| Student 4 | Scheduler, simulator, runway rules, emergencies, planning |
-| Student 5 | Graph, radar, flight tracking |
 
 ## Versioning
 See `RELEASE_NOTES.md`. Tag a release with `git tag v2.0.0`.
