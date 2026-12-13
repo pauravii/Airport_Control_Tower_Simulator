@@ -1,5 +1,8 @@
 # Airport Control Tower Simulator - Web Edition
 
+![Maven CI](https://github.com/pauravii/Airport_Control_Tower_Simulator/actions/workflows/maven-ci.yml/badge.svg)
+
+
 A web application that simulates an airport control tower. Flights arrive and depart, a priority scheduler decides who gets which runway, emergencies jump the queue, and everything is shown live in the browser: radar, runway rules, analytics charts and a runway timeline.
 
 Every decision is made by data structures written from scratch (no JDK `PriorityQueue`, `HashMap`, `Stack` or `LinkedList` in the core). Spring Boot only carries JSON between the browser and that code.
