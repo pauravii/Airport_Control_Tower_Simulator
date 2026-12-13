@@ -24,8 +24,12 @@ Airports handle hundreds of movements a day with few runways and gates. A wrong 
 ## 3. Technology stack
 Java 17, Spring Boot 3 (web layer only), Maven, JUnit 5, plain HTML/CSS/JavaScript with canvas (no external libraries, works offline).
 
+
 ## 4. Architecture
-```
+
+View the detailed [System Architecture](docs/SYSTEM_ARCHITECTURE.md).
+
+```text
 Browser (HTML, CSS, JS, canvas)
    |  JSON over HTTP
 Web layer     web, web.dto        controllers, service, JSON views
@@ -34,7 +38,10 @@ Engine        engine              simulator, scheduler, runway rules, planner, t
    |
 Data structures + model           ds.*, model   (no Spring, no web code)
 ```
+
 Details: `docs/ARCHITECTURE.md`. REST endpoints: `docs/API.md`.
+
+
 
 ## 5. Data structures and algorithms
 
