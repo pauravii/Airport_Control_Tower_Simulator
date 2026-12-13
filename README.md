@@ -1,5 +1,6 @@
 # Airport Control Tower Simulator - Web Edition
 
+
 ![Maven CI](https://github.com/pauravii/Airport_Control_Tower_Simulator/actions/workflows/maven-ci.yml/badge.svg)
 
 
