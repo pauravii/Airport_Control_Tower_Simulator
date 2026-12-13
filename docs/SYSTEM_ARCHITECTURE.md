@@ -10,7 +10,6 @@ The application follows a layered architecture. The browser communicates with th
 ```mermaid
 flowchart TB
     A["Browser UI<br/>HTML, CSS, JavaScript, Canvas"]
-
     B["HTTP / JSON API"]
 
     subgraph WEB["Web Layer - Spring Boot"]
@@ -28,8 +27,8 @@ flowchart TB
     end
 
     subgraph CORE["Core Layer"]
-        K["Custom Data Structures<br/>Hash Table, Heap, Stack, Queues,<br/>Linked Lists, Trees and Graphs"]
-        L["Model Classes<br/>Flight, Runway, Gate, Airport"]
+        K["Custom Data Structures"]
+        L["Model Classes"]
     end
 
     A <-->|"JSON over HTTP"| B
@@ -48,6 +47,7 @@ flowchart TB
     I <--> K
     J <--> K
 ```
+
 
 ## Layer Responsibilities
 
